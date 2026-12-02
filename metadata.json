@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Weather Intelligence",
+  "description": "Real-time meteorological intelligence, 7-day forecast, temperature trend analytics, and daily activity planning powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
